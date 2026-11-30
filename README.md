@@ -12,7 +12,7 @@ PROCEDURE:
 1. Open Autodesk Fusion 360, select New, and start creating the sketch. 
 Go to the Create menu and select Create Sketch. Now draw a line using the Line tool from the center, both upward and downward
 
-<img width="600" height="402" alt="Screenshot 2026-11-29 145423" src="https://github.com/user-attachments/assets/445c16a7-617a-42d1-983b-1a3d8f7f0a70" />
+<img width="600" height="202" alt="Screenshot 2026-11-29 145423" src="https://github.com/user-attachments/assets/445c16a7-617a-42d1-983b-1a3d8f7f0a70" />
 
 2.  Then draw four circles with radii of 16 mm, 21 mm, 32 mm, and 40 mm from the same center.
 
