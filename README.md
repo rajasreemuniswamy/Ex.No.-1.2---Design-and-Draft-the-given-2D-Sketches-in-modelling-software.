@@ -85,8 +85,7 @@ SKETCH:
 OUTPUT: 
 
 
-
-![Uploading Monochrome Mechanical Engineering Blueprint (1).png…]()
+"C:\Users\acer\Downloads\Monochrome Mechanical Engineering Blueprint (1).png"
 
 
 
