@@ -2,7 +2,9 @@ Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling
 software. 
 _________________________________________________________________________ 
 AIM: 
-To sketch the given drawing with dimensions using fusion 360 tool. 
+To sketch the given drawing with dimensions using fusion 360 tool.
+
+
 REQUIREMENTS: 
 1. Autodesk fusion 360 
 2. Windows 10 
