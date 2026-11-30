@@ -79,13 +79,14 @@ and give a width of 20 mm.
 
 SKETCH:
 
-<img width="553" height="429" alt="Screenshot 2026-10-10 163629" src="https://github.com/user-attachments/assets/88b2ae89-aa81-4d04-aec8-537c09e83de4" />
+<img width="553" height="459" alt="Screenshot 2026-10-10 163629" src="https://github.com/user-attachments/assets/88b2ae89-aa81-4d04-aec8-537c09e83de4" />
 
 
 OUTPUT: 
 
 
-"C:\Users\acer\Downloads\Monochrome Mechanical Engineering Blueprint (1).png"
+<img width="553" height="458" alt="Screenshot 2026-11-30 204417" src="https://github.com/user-attachments/assets/1be2bd31-b0a1-4596-9c80-764e5d4f22d2" />
+
 
 
 
