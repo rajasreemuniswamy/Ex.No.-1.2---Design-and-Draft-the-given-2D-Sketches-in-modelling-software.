@@ -79,7 +79,7 @@ and give a width of 20 mm.
 
 SKETCH:
 
-<img width="553" height="229" alt="Screenshot 2026-10-10 163629" src="https://github.com/user-attachments/assets/88b2ae89-aa81-4d04-aec8-537c09e83de4" />
+<img width="553" height="429" alt="Screenshot 2026-10-10 163629" src="https://github.com/user-attachments/assets/88b2ae89-aa81-4d04-aec8-537c09e83de4" />
 
 
 OUTPUT: 
